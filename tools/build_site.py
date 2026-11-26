@@ -42,7 +42,7 @@ PLAUSIBLE_SNIPPET = """    <!-- Privacy-friendly analytics by Plausible -->
 
 # Prefetch the next page on hover or touch (Chromium only; other browsers ignore it).
 SPECULATION_RULES = """    <script type="speculationrules">
-    {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/review.html"}},{"not":{"href_matches":"/downloads/*"}},{"not":{"href_matches":"/audios/*"}},{"not":{"href_matches":"/pronunciacion.html*"}}]},"eagerness":"moderate"}]}
+    {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[href*='?word='], [href$='.pdf'], [href$='.mp3']"}}]},"eagerness":"moderate"}]}
     </script>"""
 
 SKIP_LINK = '<a class="skip-link" href="#contenido">Saltar al contenido</a>'

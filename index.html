@@ -198,7 +198,7 @@
       plausible.init()
     </script>
     <script type="speculationrules">
-    {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/review.html"}},{"not":{"href_matches":"/downloads/*"}},{"not":{"href_matches":"/audios/*"}},{"not":{"href_matches":"/pronunciacion.html*"}}]},"eagerness":"moderate"}]}
+    {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[href*='?word='], [href$='.pdf'], [href$='.mp3']"}}]},"eagerness":"moderate"}]}
     </script>
 </head>
 <body class="home-page">
