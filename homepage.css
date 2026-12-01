@@ -211,6 +211,53 @@ h1 {
     letter-spacing: 0;
 }
 
+.hook {
+    display: grid;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.hook-line {
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 12px;
+}
+
+.hook-tag {
+    flex: 0 0 auto;
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: #e3e9ef;
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.hook-quote {
+    font-size: clamp(1.2rem, 2.3vw, 1.7rem);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.hook-old .hook-quote {
+    color: var(--muted);
+    text-decoration: line-through;
+    text-decoration-color: var(--red);
+    text-decoration-thickness: 2px;
+}
+
+.hook-new .hook-tag {
+    background: var(--red);
+    color: #ffffff;
+}
+
+.hook-new .hook-quote {
+    color: var(--blue-dark);
+}
+
 .lead {
     max-width: 680px;
     margin: 20px 0 0;
@@ -508,6 +555,38 @@ h1 {
     padding: 22px;
 }
 
+.book-video-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
+}
+
+.book-video-grid .quote-grid {
+    grid-template-columns: 1fr;
+}
+
+.book-video {
+    margin: 0;
+}
+
+.book-video video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--blue);
+    box-shadow: 0 8px 22px rgba(23, 43, 58, 0.06);
+}
+
+.book-video figcaption {
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 0.92rem;
+}
+
 .quote-card strong {
     color: var(--green);
 }
@@ -661,6 +740,7 @@ h1 {
 @media (max-width: 900px) {
     .hero-shell,
     .audio-grid,
+    .book-video-grid,
     .resource-shell,
     .purchase-band .section-shell {
         grid-template-columns: 1fr;
@@ -740,6 +820,16 @@ h1 {
     h1 {
         font-size: 2.45rem;
         line-height: 1.02;
+    }
+
+    .hook {
+        margin-top: 16px;
+        gap: 12px;
+    }
+
+    .hook-line {
+        flex-direction: column;
+        gap: 4px;
     }
 
     .lead {

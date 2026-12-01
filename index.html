@@ -26,7 +26,7 @@
     <meta name="twitter:image" content="https://librodeingles.com/images/og-default.jpg">
     <title>Libro de inglés para españoles con audios | De FAK a Fluent</title>
     <link rel="preload" as="image" href="/images/book-cover-970.webp" imagesrcset="/images/book-cover-520.webp 520w, /images/book-cover-970.webp 970w" imagesizes="(max-width: 640px) 205px, 420px" fetchpriority="high">
-    <link rel="stylesheet" href="/homepage.css?v=2026-11-15">
+    <link rel="stylesheet" href="/homepage.css?v=2026-12-01">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -135,6 +135,20 @@
                 ]
             },
             {
+                "@type": "VideoObject",
+                "@id": "https://librodeingles.com/#book-video",
+                "name": "De FAK a Fluent: el inglés que no te enseñaron en clase",
+                "description": "Vídeo de 20 segundos, sin sonido, con páginas reales del libro De FAK a Fluent: pronunciación, falsos amigos, phrasal verbs y audios.",
+                "thumbnailUrl": "https://librodeingles.com/images/video-poster.webp",
+                "contentUrl": "https://librodeingles.com/videos/de-fak-a-fluent.mp4",
+                "uploadDate": "2026-12-01",
+                "duration": "PT20S",
+                "inLanguage": "es",
+                "about": {
+                    "@id": "https://librodeingles.com/#book"
+                }
+            },
+            {
                 "@type": "FAQPage",
                 "@id": "https://librodeingles.com/#faq",
                 "mainEntity": [
@@ -223,6 +237,10 @@
                 <div class="hero-copy">
                     <p class="eyebrow">Libro + audios gratis</p>
                     <h1>De FAK a Fluent</h1>
+                    <div class="hook">
+                        <p class="hook-line hook-old"><span class="hook-tag">En clase</span> <span class="hook-quote" lang="en">“I’m fine, thank you, and you?”</span></p>
+                        <p class="hook-line hook-new"><span class="hook-tag">En la vida real</span> <span class="hook-quote" lang="en">“Pretty good! How about you?”</span></p>
+                    </div>
                     <p class="lead">El libro de inglés para españoles que quieren sonar más claros, entender conversaciones reales y practicar con audios directos desde cada lección. Escrito por <a href="/contacto.html">Javier Sanz</a>, un español que también confundió <em>beach</em> con otra cosa.</p>
                     <div class="button-row">
                         <a class="button primary" href="https://www.amazon.es/dp/B0DN6V5VDW" target="_blank" rel="noopener noreferrer">Comprar en Amazon</a>
@@ -390,14 +408,24 @@
                     <h2 id="practice-title">Qué vas a practicar con el libro.</h2>
                     <p>No se trata de memorizar listas. La idea es entender por qué el inglés se siente raro desde el español y practicar justo donde suele fallar.</p>
                 </div>
-                <div class="quote-grid">
-                    <div class="quote-card">
-                        <h3><strong>Pronunciación que se entiende</strong></h3>
-                        <p>Sonidos como TH, H, vocales cortas y palabras con OUGH explicados desde los errores típicos de un español.</p>
-                    </div>
-                    <div class="quote-card">
-                        <h3><strong>Inglés de conversación</strong></h3>
-                        <p>Frases reales para saludar, responder, sonar más natural y entender cómo se juntan las palabras al hablar.</p>
+                <div class="book-video-grid">
+                    <figure class="book-video">
+                        <video id="book-video" width="1280" height="720" poster="/images/video-poster.webp" preload="none" muted loop playsinline controls aria-label="Vídeo de 20 segundos, sin sonido, con páginas reales del libro De FAK a Fluent">
+                            <source src="/videos/de-fak-a-fluent.mp4" type="video/mp4">
+                            Tu navegador no puede reproducir este vídeo.
+                        </video>
+                        <figcaption>Vídeo sin sonido, 20 segundos: páginas reales del libro, del «I’m fine, thank you, and you?» de clase a lo que se oye en la vida real.</figcaption>
+                    </figure>
+                    <div class="quote-grid">
+                        <div class="quote-card">
+                            <h3><strong>Pronunciación que se entiende</strong></h3>
+                            <p>Sonidos como TH, H, vocales cortas y palabras con OUGH explicados desde los errores típicos de un español.</p>
+                        </div>
+                        <div class="quote-card">
+                            <h3><strong>Inglés de conversación</strong></h3>
+                            <p>Frases reales para saludar, responder, sonar más natural y entender cómo se juntan las palabras al hablar.</p>
+                        </div>
+                        <a class="button primary" href="https://www.amazon.es/dp/B0DN6V5VDW" target="_blank" rel="noopener noreferrer">Ver el libro en Amazon</a>
                     </div>
                 </div>
             </div>
@@ -503,5 +531,30 @@
             </nav>
         </div>
     </footer>
+    <script>
+    // Plays the book video only while it is on screen; never for visitors who asked for less motion or less data.
+    (function () {
+        var video = document.getElementById('book-video');
+        if (!video || !('IntersectionObserver' in window)) return;
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        if (navigator.connection && navigator.connection.saveData) return;
+        var stoppedByVisitor = false;
+        video.addEventListener('pause', function () { if (!video.dataset.auto) stoppedByVisitor = true; });
+        video.addEventListener('play', function () { if (!video.dataset.auto) stoppedByVisitor = false; });
+        new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (stoppedByVisitor) return;
+                video.dataset.auto = '1';
+                if (entry.isIntersecting) {
+                    var started = video.play();
+                    if (started && started.catch) started.catch(function () {});
+                } else {
+                    video.pause();
+                }
+                setTimeout(function () { delete video.dataset.auto; }, 0);
+            });
+        }, { threshold: 0.6 }).observe(video);
+    })();
+    </script>
 </body>
 </html>
