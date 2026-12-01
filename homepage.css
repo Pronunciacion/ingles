@@ -182,9 +182,13 @@ h3 {
     max-width: 430px;
 }
 
+.cover-frame {
+    background: radial-gradient(closest-side, rgba(26, 77, 134, 0.13), rgba(26, 77, 134, 0) 100%);
+}
+
+/* the picture is a cut-out with its own soft shadow, so it needs no box or filter */
 .book-cover {
-    width: min(100%, 420px);
-    filter: drop-shadow(0 24px 28px rgba(23, 43, 58, 0.22));
+    width: min(100%, 430px);
 }
 
 .eyebrow {
@@ -813,8 +817,7 @@ h1 {
     }
 
     .book-cover {
-        width: min(64vw, 205px);
-        filter: drop-shadow(0 16px 22px rgba(23, 43, 58, 0.18));
+        width: min(70vw, 230px);
     }
 
     h1 {
