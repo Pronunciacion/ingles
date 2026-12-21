@@ -322,22 +322,39 @@
     </style>
     <script defer src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js" integrity="sha384-b5Ya4Bq3qCyz39m2ISh+4DxjAIljdeFwK/BsXLuj9gugaNwAcj/ia15fxNZL9Nlx" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
     <script>
-        function getAudioFileFromQuery() {
-            var urlParams = new URLSearchParams(window.location.search);
-            return decodeURIComponent(urlParams.get('word'));
+        // Los QR de la primera edición aún llevan los nombres originales.
+        const serieBook = 'Book_cook_look_foot_hook_took_cookie.';
+        const tomas = new Map([
+            [serieBook + 'toma.1', 'Primera toma'],
+            [serieBook + 'toma.2', 'Segunda toma']
+        ]);
+        const nombresAnteriores = new Map([
+            [serieBook + '(correcto)', serieBook + 'toma.1'],
+            [serieBook + '(LOL)', serieBook + 'toma.2']
+        ]);
+
+        const playerURL = new URL(window.location.href);
+        const requestedWord = playerURL.searchParams.get('word');
+        const word = nombresAnteriores.get(requestedWord) || requestedWord;
+        if (word !== requestedWord) {
+            playerURL.searchParams.set('word', word);
+            try {
+                history.replaceState(history.state, '', playerURL.href);
+            } catch {
+                // Algunos lectores QR no permiten modificar el historial.
+            }
         }
 
         let audioPlayer, playButton, progressBar, timeDisplay;
         let isPlaying = false;
 
         function loadAudio() {
-            var word = getAudioFileFromQuery();
             if (word) {
-                var fileName = word;
-                var formattedWords;
-                formattedWords = word.split('.').join(' ');
-                formattedWords = formattedWords.split('_').join(', ');
-                formattedWords = formattedWords.charAt(0).toUpperCase() + formattedWords.slice(1);
+                const fileName = encodeURIComponent(word);
+                const words = word.split('.').join(' ').split('_').join(', ');
+                const formattedWords = tomas.has(word)
+                    ? 'Book, cook, look…\n' + tomas.get(word)
+                    : words.charAt(0).toUpperCase() + words.slice(1);
                 document.getElementById('audio-source').src = '/audios/' + fileName + '.mp3';
                 document.getElementById('word-display').innerText = formattedWords;
                 audioPlayer.load();
@@ -383,7 +400,7 @@
                 navigator.share({
                     title: 'Pronunciación de Palabras',
                     text: 'Escucha la pronunciación de estas palabras.',
-                    url: window.location.href
+                    url: playerURL.href
                 }).catch(console.error);
             } else {
                 alert('Tu navegador no soporta la funcionalidad de compartir.');
@@ -542,7 +559,6 @@
             loadAudio();
 
             // Auto-play audio if redirected via QR
-            const word = getAudioFileFromQuery();
             if (word && audioPlayer.readyState >= 1) { // Ensure audio is loaded
                 audioPlayer.play().catch(error => {
                     console.error('Auto-play failed:', error);
@@ -592,7 +608,7 @@
         <div class="button-container">
             <a href="#" class="button share-button" onclick="shareAudio(); return false;">Compartir Audio</a>
             <a href="https://www.amazon.es/dp/B0DN6V5VDW" class="button buy-button" target="_blank" rel="noopener noreferrer">Comprar el Libro</a>
-            <a href="https://www.amazon.com/review/create-review?&asin=B0DN6V5VDW" class="button review-button" target="_blank" rel="noopener noreferrer">Escribir reseña en Amazon</a>
+            <a href="/review.html" class="button review-button" target="_blank" rel="noopener noreferrer">Escribir reseña en Amazon.es</a>
             <button id="qr-button" class="button qr-button">Escanear QR</button>
         </div>
     </div>

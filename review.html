@@ -1,22 +1,24 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Redirecting...</title>
+    <title>Tu reseña de De FAK a Fluent en Amazon.es</title>
     <meta name="robots" content="noindex, nofollow">
-    <meta http-equiv="refresh" content="0; URL='https://www.amazon.es/review/create-review?asin=B0DN6V5VDW'" />
+    <noscript>
+        <meta http-equiv="refresh" content="0; url=https://www.amazon.es/review/create-review?asin=B0DN6V5VDW">
+    </noscript>
     <!-- Privacy-friendly analytics by Plausible -->
     <script async src="https://plausible.io/js/pa-4T40IxASAXWTjmNAWDMvd.js"></script>
     <script>
       window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
       plausible.init()
     </script>
-    <script>
-        window.location.href = "https://www.amazon.es/review/create-review?asin=B0DN6V5VDW";
-    </script>
 </head>
 <body>
-    <p>If you are not redirected automatically, please <a href="https://www.amazon.es/review/create-review?asin=B0DN6V5VDW">click here</a>.</p>
+    <p>Si no se abre Amazon.es, <a id="resena" href="https://www.amazon.es/review/create-review?asin=B0DN6V5VDW">escribe aquí tu reseña de <em>De FAK a Fluent</em></a>.</p>
+    <script>
+        window.location.replace(document.getElementById('resena').href);
+    </script>
 </body>
 </html>

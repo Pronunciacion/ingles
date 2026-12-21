@@ -253,7 +253,7 @@ TIPS = [
     (
         "Book y moon no comparten vocal",
         "Book tiene una vocal corta; moon es más larga. No pronuncies todas las dobles O como una u española.",
-        "/audio/book-cook-look-foot-hook-took-cookie-correcto.html",
+        "/audio/book-cook-look-foot-hook-took-cookie-toma-1.html",
     ),
     (
         "Love no se lee con o española",

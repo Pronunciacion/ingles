@@ -324,7 +324,7 @@ ARTICLES: list[dict] = [
                 <div class="mini-card"><strong>1. La H no es una jota</strong><span>En <em>hello</em> o <em>hard</em>, expulsa aire suave, como si echaras vaho en una ventana. No lleves el sonido a la jota española. Practica con <a href="/audio/hello-hard.html">hello y hard</a>.</span></div>
                 <div class="mini-card"><strong>2. No conviertas la V en B</strong><span><em>Very</em> necesita labio inferior y dientes superiores. Si suena como <em>bery</em>, pierdes una diferencia muy visible. Escucha <a href="/audio/very-good.html">very good</a>.</span></div>
                 <div class="mini-card"><strong>3. La I corta no es una i española</strong><span><em>Bit</em>, <em>win</em> y <em>lip</em> se acercan a una vocal relajada entre i y e. Evita que <em>sit</em> suene como <em>seat</em>. Escucha <a href="/audio/bit-big-win-lip-clip.html">bit, big, win, lip, clip</a>.</span></div>
-                <div class="mini-card"><strong>4. Book y moon no comparten vocal</strong><span><em>Book</em> tiene una vocal corta; <em>moon</em>, una más larga. No pronuncies todas las dobles O como una u española. Compara <a href="/audio/book-cook-look-foot-hook-took-cookie-correcto.html">book, cook, look</a> con <a href="/audio/moon-food-room-school-tool-noodle-cool.html">moon, food, room</a>.</span></div>
+                <div class="mini-card"><strong>4. Book y moon no comparten vocal</strong><span><em>Book</em> tiene una vocal corta; <em>moon</em>, una más larga. No pronuncies todas las dobles O como una u española. Compara <a href="/audio/book-cook-look-foot-hook-took-cookie-toma-1.html">book, cook, look</a> con <a href="/audio/moon-food-room-school-tool-noodle-cool.html">moon, food, room</a>.</span></div>
                 <div class="mini-card"><strong>5. Love no se lee con o española</strong><span>La vocal de <em>love</em> no es la de <em>lobo</em>. Compararla con <em>move</em> ayuda a notar que la ortografía engaña. Practica con <a href="/audio/love-clove-move.html">love, clove, move</a>.</span></div>
                 <div class="mini-card"><strong>6. TH puede vibrar o no</strong><span><em>Think</em> no vibra; <em>they</em> sí. Primero coloca la lengua entre los dientes, luego decide si añades voz. Empieza con <a href="/audio/sonido-th-entre-dientes.html">TH entre dientes</a> y <a href="/audio/sonido-th-paladar.html">TH frente a D</a>.</span></div>
                 <div class="mini-card"><strong>7. No metas una e antes de S</strong><span><em>Spain</em> no es <em>espain</em>. Empieza directamente en la S, aunque al principio te parezca brusco. Prueba con <a href="/audio/i-am-spanish.html">I am Spanish</a>.</span></div>
@@ -541,7 +541,7 @@ ARTICLES: list[dict] = [
                 <tr><td><span class="ipa">/ɑː/</span></td><td>car</td><td>UK /kɑː/<br>US /kɑːr/</td><td>Parecida</td><td>Una a larga y abierta, con la lengua atrás. Está en <em>calm</em> y <em>palm</em>, del <a href="/audio/walk-talk-half-calm-salmon-would-should-yolk-palm-chalk-walkie-talkie.html">audio de letras mudas</a>.</td></tr>
                 <tr><td><span class="ipa">/ɒ/</span></td><td>hot</td><td>UK /hɒt/<br>US /hɑːt/</td><td>Parecida (solo UK)</td><td>Una o corta y abierta. En EE. UU. estas palabras van con /ɑː/. Audio: <a href="/audio/lack-lock-look-luke.html">lock</a> y <a href="/audio/bomb-tomb-comb.html">bomb</a>.</td></tr>
                 <tr><td><span class="ipa">/ɔː/</span></td><td>door</td><td>UK /dɔː/<br>US /dɔːr/</td><td>Parecida</td><td>Una o larga, con los labios bien redondeados. Audio: <a href="/audio/door-floor-score-shore-roar-soar.html">door, floor, score, shore</a>.</td></tr>
-                <tr><td><span class="ipa">/ʊ/</span></td><td>book</td><td>UK y US /bʊk/</td><td>No</td><td>Una u corta y relajada, con los labios poco redondeados. Audio: <a href="/audio/book-cook-look-foot-hook-took-cookie-correcto.html">book, cook, look</a> (y el <a href="/audio/book-cook-look-foot-hook-took-cookie-lol.html">error típico</a>).</td></tr>
+                <tr><td><span class="ipa">/ʊ/</span></td><td>book</td><td>UK y US /bʊk/</td><td>No</td><td>Una u corta y relajada, con los labios poco redondeados. Compara la <a href="/audio/book-cook-look-foot-hook-took-cookie-toma-1.html">primera toma</a> y la <a href="/audio/book-cook-look-foot-hook-took-cookie-toma-2.html">segunda toma</a> de <em>book, cook, look</em>.</td></tr>
                 <tr><td><span class="ipa">/uː/</span></td><td>food</td><td>UK y US /fuːd/</td><td>Casi</td><td>Como nuestra u, pero más larga. Audio: <a href="/audio/moon-food-room-school-tool-noodle-cool.html">moon, food, room, school</a>.</td></tr>
                 <tr><td><span class="ipa">/ɜː/</span></td><td>bird</td><td>UK /bɜːd/<br>US /bɝːd/</td><td>No</td><td>Boca relajada y medio abierta: ni e ni o. En EE. UU. lleva r. Audio: <a href="/audio/bird-bear-beer-beard.html">bird</a>.</td></tr>
                 <tr><td><span class="ipa">/ə/</span></td><td>about</td><td>UK y US /əˈbaʊt/</td><td>No</td><td>La schwa: vocal neutra y débil de las sílabas átonas. La oirás en formas débiles como <a href="/audio/could-have-should-have-would-have.html">could have</a>.</td></tr>
@@ -2276,7 +2276,7 @@ ARTICLES: list[dict] = [
                 <div class="mini-card"><strong>O larga /ɔː/</strong><span><em>door, floor, score, shore</em>. No la mezcles con la doble O de <em>book</em>.</span></div>
                 <div class="mini-card"><strong>OO inesperada /ʌ/</strong><span><em>blood</em> y <em>flood</em> suenan con la vocal de <em>cut</em>: <span class="ipa">/blʌd/</span>, <span class="ipa">/flʌd/</span>.</span></div>
                 </div>
-                <p>Escucha la versión correcta de <a href="/audio/book-cook-look-foot-hook-took-cookie-correcto.html">book, cook, look, foot, hook, took, cookie</a> y compárala con <a href="/audio/moon-food-room-school-tool-noodle-cool.html">moon, food, room, school, tool, noodle, cool</a>. Si quieres reírte un poco, también está la <a href="/audio/book-cook-look-foot-hook-took-cookie-lol.html">versión con el error típico</a>. Y para la O larga, <a href="/audio/door-floor-score-shore-roar-soar.html">door, floor, score, shore, roar, soar</a>.</p>
+                <p>Escucha la <a href="/audio/book-cook-look-foot-hook-took-cookie-toma-1.html">primera toma</a> y la <a href="/audio/book-cook-look-foot-hook-took-cookie-toma-2.html">segunda toma</a> de <em>book, cook, look, foot, hook, took, cookie</em>. ¿Qué voz usa la vocal de <em>book</em> en las siete palabras? Elige antes de ver la solución. Luego compara esa vocal con la de <a href="/audio/moon-food-room-school-tool-noodle-cool.html">moon, food, room, school, tool, noodle, cool</a>. Y para la O larga, <a href="/audio/door-floor-score-shore-roar-soar.html">door, floor, score, shore, roar, soar</a>.</p>
                 <h2 id="tres-aes">Cat, cut y cart: tres “aes” que en español son una</h2>
                 <p>Donde el español tiene una sola a, el inglés tiene tres sonidos que cambian el significado:</p>
                 <ul>
@@ -3737,8 +3737,36 @@ def render_article_hub() -> str:
 </html>"""
 
 
+# Keep both direct MP3 links and existing /audio/ bookmarks usable without
+# listing the legacy names as extra recordings or giving away the answer.
+BOOK_FIRST = "Book_cook_look_foot_hook_took_cookie.toma.1.mp3"
+BOOK_SECOND = "Book_cook_look_foot_hook_took_cookie.toma.2.mp3"
+LEGACY_RECORDINGS = {
+    "Book_cook_look_foot_hook_took_cookie.(correcto).mp3": BOOK_FIRST,
+    "Book_cook_look_foot_hook_took_cookie.(LOL).mp3": BOOK_SECOND,
+}
+
+
 def audio_files() -> list[str]:
-    return sorted(path.name for path in (ROOT / "audios").glob("*.mp3"))
+    return sorted(path.name for path in (ROOT / "audios").glob("*.mp3") if path.name not in LEGACY_RECORDINGS)
+
+
+def legacy_audio_redirect(filename: str) -> str:
+    path = f"/audio/{audio_slug(filename)}.html"
+    return f"""<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, follow">
+    <link rel="canonical" href="{BASE_URL}{path}">
+    <meta http-equiv="refresh" content="0; url={path}">
+    <title>{esc(audio_display_name(filename))}</title>
+</head>
+<body>
+    <p><a href="{path}">Escuchar el audio de {esc(audio_display_name(filename))}</a></p>
+</body>
+</html>"""
 
 
 AUDIO_DATA_FILE = ROOT / "tools" / "audio_pronunciation.json"
@@ -3751,6 +3779,8 @@ def audio_entry(filename: str) -> dict:
 
 
 AUDIO_DISPLAY_OVERRIDES = {
+    BOOK_FIRST: "Book, cook, look… · Primera toma",
+    BOOK_SECOND: "Book, cook, look… · Segunda toma",
     "doing.well.yourself.mp3": "Doing well, yourself?",
     "either.American_either.British.mp3": "Either: American vs. British",
     "hanging.mp3": "Hanging in there",
@@ -3763,8 +3793,6 @@ AUDIO_DISPLAY_OVERRIDES = {
 
 AUDIO_SEO_LABEL_OVERRIDES = {
     "American_British_Australian_Irish_Spanish.mp3": "Acentos: American, British...",
-    "Book_cook_look_foot_hook_took_cookie.(LOL).mp3": "Book/cook/look: error común",
-    "Book_cook_look_foot_hook_took_cookie.(correcto).mp3": "Book/cook/look: correcto",
     "Could.have_should.have_would.have.mp3": "Could've, should've, would've",
     "Education_individual_gradual_schedule_procedure_residual.mp3": "Sonido J: education, schedule...",
     "Light_love_listen_like_late_learn_laugh.mp3": "L inicial: light, love, listen...",
@@ -3784,7 +3812,6 @@ def audio_display_name(filename: str) -> str:
         return AUDIO_DISPLAY_OVERRIDES[filename]
     stem = Path(filename).stem
     text = stem.replace("_", ", ").replace(".", " ")
-    text = text.replace("(correcto)", "(correcto)").replace("(LOL)", "(LOL)")
     text = re.sub(r"\s+", " ", text).strip()
     return text[:1].upper() + text[1:]
 
@@ -3832,9 +3859,9 @@ def audio_description(filename: str) -> str:
 
 
 def audio_mini_transcript(filename: str) -> str:
-    text = audio_display_name(filename)
-    text = re.sub(r"\s+\((correcto|LOL)\)$", "", text)
-    return text
+    if filename in (BOOK_FIRST, BOOK_SECOND):
+        return "Book, cook, look, foot, hook, took, cookie"
+    return audio_display_name(filename)
 
 
 def audio_focus_note(filename: str) -> str:
@@ -4049,6 +4076,26 @@ def related_articles_for_audio(filename: str) -> list[str]:
     return chosen
 
 
+def render_audio_practice(filename: str, faq_html: str) -> str:
+    if filename in (BOOK_FIRST, BOOK_SECOND):
+        other, label = (BOOK_SECOND, "segunda") if filename == BOOK_FIRST else (BOOK_FIRST, "primera")
+        return f"""                <p><a href="/audio/{audio_slug(other)}.html">Escuchar la {label} toma</a></p>
+                <details class="lesson-box">
+                    <summary>¿Ya has elegido? Ver la solución</summary>
+                    <p>La primera voz habría aprobado. La segunda se habría quedado de charla con los abuelos. Para practicar, imita la <a href="/audio/{audio_slug(BOOK_FIRST)}.html">primera toma</a>. Fíjate en la vocal de <em>book</em> y <em>foot</em>, la /ʊ/.</p>
+{render_audio_pronunciation(filename)}
+{render_audio_notes(filename)}
+                </details>
+{faq_html}"""
+    return f"""                <p>Repite el audio varias veces en voz alta. La primera escucha debería centrarse en reconocer los sonidos; las siguientes, en imitar ritmo, acento y unión entre palabras.</p>
+{render_audio_pronunciation(filename)}
+{render_audio_notes(filename)}
+                <div class="lesson-box">
+                    <strong>Consejo de práctica:</strong> reproduce el audio, pausa, repite la frase completa y vuelve a escuchar. Si una palabra se te resiste, no la practiques sola durante demasiado tiempo: vuelve pronto a la frase completa.
+                </div>
+{faq_html}"""
+
+
 def render_audio_page(filename: str) -> str:
     slug = audio_slug(filename)
     path = f"/audio/{slug}.html"
@@ -4127,13 +4174,7 @@ def render_audio_page(filename: str) -> str:
                         Tu navegador no soporta el elemento de audio.
                     </audio>
                 </div>
-                <p>Repite el audio varias veces en voz alta. La primera escucha debería centrarse en reconocer los sonidos; las siguientes, en imitar ritmo, acento y unión entre palabras.</p>
-{render_audio_pronunciation(filename)}
-{render_audio_notes(filename)}
-                <div class="lesson-box">
-                    <strong>Consejo de práctica:</strong> reproduce el audio, pausa, repite la frase completa y vuelve a escuchar. Si una palabra se te resiste, no la practiques sola durante demasiado tiempo: vuelve pronto a la frase completa.
-                </div>
-{faq_html}
+{render_audio_practice(filename, faq_html)}
                 <p>También puedes abrir este audio en el <a href="/pronunciacion.html?word={dynamic_stem}">reproductor original con enlace compatible con QR</a>.</p>
 
                 <div class="related">
@@ -4395,6 +4436,8 @@ def main() -> None:
     write("audios.html", render_audio_hub(files))
     for filename in files:
         write(f"audio/{audio_slug(filename)}.html", render_audio_page(filename))
+    for old, current in LEGACY_RECORDINGS.items():
+        write(f"audio/{audio_slug(old)}.html", legacy_audio_redirect(current))
     write("sitemap.xml", render_sitemap(files))
     write("llms.txt", render_llms_txt(files))
     write("404.html", render_not_found())
