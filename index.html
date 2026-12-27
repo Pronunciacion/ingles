@@ -2,6 +2,89 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <!-- Compatibilidad con los enlaces antiguos del libro: conservar el reproductor QR. -->
+    <script>
+    (() => {
+        'use strict';
+        const params = new URLSearchParams(window.location.search);
+        const words = params.getAll('word');
+        if (words.length !== 1 || !words[0]) return;
+        // IDs exactos comprobados en las 60 fichas de audio; las dos variantes antiguas
+        // de Book, cook, look... ya se resuelven dentro de pronunciacion.html.
+        const valid = new Set([
+            "American_British_Australian_Irish_Spanish",
+            "Bomb_Tomb_Comb",
+            "Book_cook_look_foot_hook_took_cookie.(LOL)",
+            "Book_cook_look_foot_hook_took_cookie.(correcto)",
+            "Book_cook_look_foot_hook_took_cookie.toma.1",
+            "Book_cook_look_foot_hook_took_cookie.toma.2",
+            "Could.have_should.have_would.have",
+            "Did.you.see.that",
+            "Education_individual_gradual_schedule_procedure_residual",
+            "Give.me.that",
+            "Going.to",
+            "Hello_hard",
+            "How's.everything",
+            "How's.it.going",
+            "How's.your.day.going",
+            "I.am.Spanish",
+            "I.am.from.Spain.and.I.am.33",
+            "I.gotta.go",
+            "I.want.to.go.to.London",
+            "Let.me.see",
+            "Light_love_listen_like_late_learn_laugh",
+            "Live_leave_leaf",
+            "McDonald's",
+            "Microsoft_up_us_uncle_umbrella",
+            "Moon_food_room_school_tool_noodle_cool",
+            "Out.of_kind.of_sort.of",
+            "Skill_goal_ball_full_world_call_feel_school",
+            "Tell.them.to.come.back.home",
+            "Though_Through_Tough_Cough_Enough_Bough_Thought_Plough",
+            "Walk_talk_half_calm_salmon_would_should_yolk_palm_chalk_walkie-talkie",
+            "What's.going.on",
+            "bird_bear_beer_beard",
+            "bit_big_win_lip_clip",
+            "doing.well",
+            "doing.well.yourself",
+            "door_floor_score_shore_roar_soar",
+            "either.American_either.British",
+            "fak_fuck",
+            "focus",
+            "hanging",
+            "hit",
+            "how's.it.been",
+            "how've.you.been",
+            "how.are.you",
+            "jump_John_job_jungle_enjoy",
+            "lack_lock_look_luke",
+            "love_clove_move",
+            "mountain_button_cotton_manhattan",
+            "pick.it.up",
+            "pretty.good",
+            "red_car_around_right_sorry",
+            "rocket.science",
+            "sonido.'th'.Entre.Dientes",
+            "sonido.'th'.Paladar",
+            "stop",
+            "take.it.off",
+            "texts_guests_desks_costs",
+            "though_tough_thought_taught",
+            "time",
+            "very.good",
+            "what's.up",
+            "yellow_young_you_yes"
+        ]);
+        if (!valid.has(words[0])) return;
+        const destination = new URL('/pronunciacion.html', window.location.origin);
+        destination.searchParams.set('word', words[0]);
+        // Conservar los parámetros de campaña, si existían, sin reenviar otros datos.
+        for (const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term']) {
+            if (params.has(key)) destination.searchParams.set(key, params.get(key));
+        }
+        window.location.replace(destination.href);
+    })();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="De FAK a Fluent es un libro de inglés para españoles con 60 audios gratis, guías de pronunciación con IPA y práctica para entender conversaciones reales.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
